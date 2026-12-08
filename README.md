@@ -1,4 +1,4 @@
-![[images/github-banner.png]]
+![Indra's Banner](images/github-banner.png)
 
 ## Overall Dev Report
 
