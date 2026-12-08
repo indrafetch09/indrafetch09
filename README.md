@@ -25,4 +25,4 @@ CSS                        10 hrs 34 mins        ⣄⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 ## 📊 GitHub Stat & Graph:
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ashutosh00710)](https://github.com/indrafetch09/github-readme-activity-graph)
+[![Indra's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=indrafetch09&theme=github-compact)](https://github.com/indrafetch09/github-readme-activity-graph)
